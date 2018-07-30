@@ -1,4 +1,5 @@
 ![ASMC Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/ASMC.png)
+
 ![S2S Prediction Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/S2S.jpg)
 ![IRI Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/IRI.jpg)
 
