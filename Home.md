@@ -1,6 +1,8 @@
-![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/mss-ccrs-logo.png)
-![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/asmc-logo.png)
-![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/S2S-logo.png)
+![](https://drive.google.com/open?id=1h26cEJS-zXq5dkyEx2AO0ZIhVG27vDJb)
+![](https://drive.google.com/open?id=1DRfNIJtsY4S0r-J84pByudVp8Aq9YlJ1)
+![](https://drive.google.com/open?id=1ltHrrfEwlHEbJXSijucDP9kAfB8Eu7U0)
+![](https://drive.google.com/open?id=1xh5evuODGd5hhEPKpmLlypX8250yMFi5)
+![](https://drive.google.com/open?id=1eNY13zxCSlTw3htFtAXeUuWRrnIXJqWP)
 
 # Second Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA II)
 ## Singapore, 13 - 17 Aug 2017
