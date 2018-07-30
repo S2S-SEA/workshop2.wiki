@@ -1,3 +1,15 @@
+## Activities  
+### Pre-Workshop  
+**A0.1** [Installing tools for processing S2S data](A0.1-Installing-tools-for-processing-S2S-data)  
+**A0.2** [Setting shared folder to data](A0.2-Setting-shared-folder-to-data)  
+
+### Workshop Programme
+* [Day 1, 13 Aug] (Day-1-Workshop-Programme)
+* [Day 2, 14 Aug] (Day-2-Workshop-Programme)
+* [Day 3, 15 Aug] (Day-3-Workshop-Programme)
+* [Day 4, 16 Aug] (Day-4-Workshop-Programme)
+* [Day 5, 17 Aug] (Day-5-Workshop-Programme)
+
 ### Resources
 * Presentations on Google Drive
 * Data on Google Drive
