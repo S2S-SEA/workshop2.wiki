@@ -1,9 +1,8 @@
-![](https://drive.google.com/open?id=1h26cEJS-zXq5dkyEx2AO0ZIhVG27vDJb)
-![](https://drive.google.com/open?id=1DRfNIJtsY4S0r-J84pByudVp8Aq9YlJ1)
-![](https://drive.google.com/open?id=1ltHrrfEwlHEbJXSijucDP9kAfB8Eu7U0)
-![](https://drive.google.com/open?id=1xh5evuODGd5hhEPKpmLlypX8250yMFi5)
-![](https://drive.google.com/open?id=1eNY13zxCSlTw3htFtAXeUuWRrnIXJqWP)
-
+![ASMC Logo](https://drive.google.com/open?id=1h26cEJS-zXq5dkyEx2AO0ZIhVG27vDJb)
+![S2S Prediction Logo](https://drive.google.com/open?id=1DRfNIJtsY4S0r-J84pByudVp8Aq9YlJ1)
+![IRI Logo](https://drive.google.com/open?id=1ltHrrfEwlHEbJXSijucDP9kAfB8Eu7U0)
+![RIMES Logo](https://drive.google.com/open?id=1xh5evuODGd5hhEPKpmLlypX8250yMFi5)
+![UN ESCAP Logo](https://drive.google.com/open?id=1eNY13zxCSlTw3htFtAXeUuWRrnIXJqWP)
 
 # Second Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA II)
 ## Singapore, 13 - 17 Aug 2017
