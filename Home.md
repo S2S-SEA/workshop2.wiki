@@ -25,4 +25,4 @@ Seamless weather-to-climate forecasts have the potential to be significantly ben
 
 Planning and management activities in the agricultural and food, disaster-risk reduction, health, and water resources often require lead-time that fall into this subseasonal to seasonal time range. These include anticipating hazards arising from early or late onsets, duration and breaks of monsoon seasons. Variations in seasonal rainfall and temperature can lead to major droughts and floods, or hazards from extreme hot and cold conditions impacting the local population. Being ready for such contingencies, through judicious use of the forecasts by operational centres and especially if they have been co-developed with and packaged for end-users, can potentially minimise the losses from weather and climate-related disasters. 
 
-[More on S2S-SEA II: Concept Note for S2S-SEA II](https://drive.google.com/open?id=1lEkYA8DF22D0jdUtiWQayObrCB-aR1Zi)
+[More on S2S-SEA II: Concept Note](https://drive.google.com/open?id=1lEkYA8DF22D0jdUtiWQayObrCB-aR1Zi)
