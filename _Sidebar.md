@@ -1,3 +1,5 @@
+[Home](https://github.com/S2S-SEA/workshop2/wiki)
+
 ## Activities  
 ### Pre-Workshop  
 **A0.1** [Installing tools for processing S2S data](A0.1-Installing-tools-for-processing-S2S-data)  
