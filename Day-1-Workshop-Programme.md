@@ -25,6 +25,6 @@
 |1600|**Tea break**||	
 |1630|(continued) 1.5 Practical: NetCDF basics|Thea Turkington|
 |1700|1.6 Practical: Python basics|Thea Turkington|
-|1800|End||	
+|1800|**End**||	
 |1845|Meet at hotel lobby||
-|1900|Welcome dinner(till ~2030 hrs)||
+|1900|Welcome dinner (till ~2030 hrs)||
