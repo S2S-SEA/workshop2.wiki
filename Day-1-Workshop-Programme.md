@@ -14,18 +14,17 @@
 ||Opening remarks by S2S Prediction Project Co-Chair|[Andrew Robertson (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/andrew-robertson/)|
 |0920|S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives|[Raizan Rahmat (Mr.), MSS](http://ccrs.weather.gov.sg/raizan-rahmat/)|
 |1000|Group photo-taking||	
-|1015|*Tea break*||	
+|1015|**Tea break**||	
 |1045|Brief introduction of all participants||	
 |1115|1.1 Lecture: Introduction to subseasonal predictions and sources of predictability|Andrew Robertson|
 |1215|1.2 Practical: setting up Linux Virtual Machine|Raizan Rahmat| 
-|1300|*Lunch*||	
+|1300|**Lunch**||	
 |1400|1.3 Lecture: Introduction to the S2S Prediction Project and the S2S Database|[Ángel G. Muñoz (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/angel-munoz/)|
-1445	1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system
-Andrew Robertson
-1530	1.5 Practical: NetCDF basics	Thea Turkington (Dr.)
-MSS
-1600	Tea break	
-1630	(continued) 1.5 Practical: NetCDF basics	Thea Turkington
-1700	1.6 Practical: Python basics	Thea Turkington
-1800	End	
-1900	Welcome dinner (hotel’s restaurant)	(till ~2030 hrs)
+|1445|1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system|Andrew Robertson|
+|1530|1.5 Practical: NetCDF basics|[Thea Turkington (Dr.), MSS](http://ccrs.weather.gov.sg/our-people/thea-turkington/)|
+|1600|**Tea break**||	
+|1630|(continued) 1.5 Practical: NetCDF basics|Thea Turkington|
+|1700|1.6 Practical: Python basics|Thea Turkington|
+|1800|End||	
+|1845|Meet at hotel lobby||
+|1900|Welcome dinner(till ~2030 hrs)||
