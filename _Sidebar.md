@@ -17,8 +17,8 @@
 * Data on Google Drive
 * [Python tutorial basics](https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
-* Preconfigured VM/appliance
-  * Warning ~ 4GB
+* [Preconfigured VM/appliance](https://drive.google.com/file/d/1-DkTI50eabTQ8wAttR0BP40tpoA6H9fj/view?usp=sharing)
+  * Warning ~ 3GB
 * Worksheets for practicals
 * Initial Dates & Weeks in Nov
 * Initial Dates & Weeks ALL Months
