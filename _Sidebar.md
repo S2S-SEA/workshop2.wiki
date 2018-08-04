@@ -15,7 +15,8 @@
 ### Resources
 * Presentations on Google Drive
 * Data on Google Drive
-* [Python tutorial basics](https://www.codecademy.com/learn/python)
+* [Python basics tutorial](https://www.codecademy.com/learn/python)
+* [netCDF basics tutorial](https://www.unidata.ucar.edu/software/netcdf/netcdf-4/newdocs/netcdf-tutorial/)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
 * [Preconfigured VM/appliance](https://drive.google.com/file/d/1-DkTI50eabTQ8wAttR0BP40tpoA6H9fj/view?usp=sharing)
   * Warning ~ 3GB
