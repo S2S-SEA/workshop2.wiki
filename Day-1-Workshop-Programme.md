@@ -8,14 +8,11 @@
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0830|	Registration at room Quartz 1, Level 6|	Local Organising Committee|
-0900	Opening	
-	Welcome address by Director of CCRS	Erland Källén (Dr.)
-Director, Centre for Climate Research Singapore (CCRS), Meteorological Service Singapore (MSS)
-	Opening remarks by S2S Prediction Project Co-Chair 	Andrew Robertson (Dr.)
-International Research Institute for Climate & Society (IRI)
-0920	S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives - expand	Raizan Rahmat (Mr.)
-MSS
+|0830|Registration at room Quartz 1, Level 6|Local Organising Committee|
+|0900|Opening||
+||Welcome address by Director of CCRS|[Erland Källén (Dr.), CCRS](http://ccrs.weather.gov.sg/our-people/erland-kallen/)|
+||Opening remarks by S2S Prediction Project Co-Chair|[Andrew Robertson (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/andrew-robertson/)|
+|0920|S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives|[Raizan Rahmat (Mr.), MSS](http://ccrs.weather.gov.sg/raizan-rahmat/)|
 
 1000	Group photo-taking	
 1015	Tea break	
