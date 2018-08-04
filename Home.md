@@ -6,7 +6,7 @@
 ![UN ESCAP Logo](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop2/logos/ESCAP.png)
 
 # Second Workshop on Subseasonal-to-Seasonal Prediction for Southeast Asia (S2S-SEA II)
-## Singapore, 13 - 17 Aug 2017
+## Singapore, 13 - 17 Aug 2018
 ### Workshop Programme (to be updated)
 * [Day 1, 13 Aug](Day-1-Workshop-Programme)
 * [Day 2, 14 Aug] (Day-2-Workshop-Programme)
