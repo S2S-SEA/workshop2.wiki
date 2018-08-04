@@ -1,5 +1,37 @@
-* This page will be populated soon.
+### S2S concepts and database (recap of first workshop concepts)
+* Introduction to participants
+* S2S-SEA Objectives/recap of S2S-SEA I workshop
+* Recap of subseasonal-to-seasonal prediction (predictability sources/potential).
+* Recap of S2S modelling system and configuration
+* Introduction to IRI’s S2S database
+* Python and netCDF primer/refresher
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0830|Registration|Meeting room|
+|0830|	Registration at room Quartz 1, Level 6|	Local Organising Committee|
+0900	Opening	
+	Welcome address by Director of CCRS	Erland Källén (Dr.)
+Director, Centre for Climate Research Singapore (CCRS), Meteorological Service Singapore (MSS)
+	Opening remarks by S2S Prediction Project Co-Chair 	Andrew Robertson (Dr.)
+International Research Institute for Climate & Society (IRI)
+0920	S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives - expand	Raizan Rahmat (Mr.)
+MSS
+
+1000	Group photo-taking	
+1015	Tea break	
+1045	Brief introduction of all participants	
+1115	1.1 Lecture: Introduction to subseasonal predictions and sources of predictability	Andrew Robertson
+1215	1.2 Practical: setting up Linux Virtual Machine 	Raizan Rahmat 
+1300	Lunch	
+1400	1.3 Lecture: Introduction to the S2S Prediction Project and the S2S Database
+Ángel G. Muñoz (Dr.)
+IRI
+1445	1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system
+Andrew Robertson
+1530	1.5 Practical: NetCDF basics	Thea Turkington (Dr.)
+MSS
+1600	Tea break	
+1630	(continued) 1.5 Practical: NetCDF basics	Thea Turkington
+1700	1.6 Practical: Python basics	Thea Turkington
+1800	End	
+1900	Welcome dinner (hotel’s restaurant)	(till ~2030 hrs)
