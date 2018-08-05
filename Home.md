@@ -9,10 +9,10 @@
 ## Singapore, 13 - 17 Aug 2018
 ### Workshop Programme (to be updated)
 * [Day 1, 13 Aug](Day-1-Workshop-Programme)
-* [Day 2, 14 Aug] (Day-2-Workshop-Programme)
-* [Day 3, 15 Aug] (Day-3-Workshop-Programme)
-* [Day 4, 16 Aug] (Day-4-Workshop-Programme)
-* [Day 5, 17 Aug] (Day-5-Workshop-Programme)  
+* [Day 2, 14 Aug](Day-2-Workshop-Programme)
+* [Day 3, 15 Aug](Day-3-Workshop-Programme)
+* [Day 4, 16 Aug](Day-4-Workshop-Programme)
+* [Day 5, 17 Aug](Day-5-Workshop-Programme)  
 
 ### Announcements
 * [This space for the latest instructions/announcements during the workshop]
