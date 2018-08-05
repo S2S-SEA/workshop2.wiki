@@ -1,0 +1,17 @@
+### Verification of indices, introduction to statistical downscaling
+* Continuation of Day 2’s verification exercises
+* Basis of statistical techniques (Model Output Statistics)
+* Introduction to the Climate Predictability Tool (CPT)
+
+|Time|Activity|Remarks|
+|---|---|---|
+|0900|3.1 Practical: Assessing forecast products for rainfall indices/percentiles (“wet” conditions)|[Ryan Kang (Mr.), MSS](http://ccrs.weather.gov.sg/our-people/ryan-kang/)|
+|1000|(continued) 3.1 Practical: Assessing forecast products for rainfall indices/percentiles (“wet” conditions”)|Ryan Kang|
+|1100|**Tea break**||	
+|1130|3.2 Practical: Continuation of analyses/summarise findings for last day presentation|All|
+|1300|**Lunch**||	
+|1400|3.3 Lecture: Statistical techniques/basis for subseasonal predictions (MOS/CCA)|Andrew W. Robertson|
+|1500|3.4 Lecture: Introduction to Climate Predictability Tool (CPT)|Ángel G. Muñoz|
+|1600|**Tea break**||	
+|1630|3.5 Practical: Using PyCPT to apply MOS to subseasonal forecasts|Ángel G. Muñoz/Andrew W Robertson|
+|1730|End||	
