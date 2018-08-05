@@ -3,17 +3,16 @@
 * Model/data skill analyses (verification)
 * Parallel session (afternoon): End-user engagement
 
-0900	4.1 Lecture: Some metrics of skill
-Ángel G. Muñoz/Andrew W Robertson
-0930	4.2 Practical: Using PyCPT to apply MOS to subseasonal forecasts	Ángel G. Muñoz/Andrew W Robertson
-1100	Tea break	
-1130	4.X Practical: Skill analysis	Ángel G. Muñoz
-1300	Lunch	
-1400	4.X Lecture/Practical:
-
-P4.X: Parallel session for end-users	
-1500	P4.X: Parallel session for end-users
-
-1600	Tea break	
-1630	4.X Practical: Continuation of analyses/summarise findings for last day presentation	
-1730	End	
+|Time|Activity|Remarks|
+|---|---|---|
+|0900|4.1 Lecture: Metrics of skill|Ángel G. Muñoz/Andrew W. Robertson|
+|0930|4.2 Practical: Using PyCPT to apply MOS to subseasonal forecasts|Ángel G. Muñoz/Andrew W. Robertson|
+|1100|**Tea break**||	
+|1130|4.3 Practical: Skill analysis|Ángel G. Muñoz|
+|1300|Lunch||	
+|1400|4.4a Practical: Continuation of analyses/summarise findings for last day presentation|NMHSs|	
+|1400|4.4b Parallel session: Requirements of end-users|End-users|	
+|1600|**Tea break**||	
+|1630|(continued) 4.4a Practical: Continuation of analyses/summarise findings for last day presentation|NMHSs|	
+|1639|(continued) 4.4b Parallel session: Requirements of end-users|End-users|	
+|1730|End||	
