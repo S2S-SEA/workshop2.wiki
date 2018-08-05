@@ -18,9 +18,9 @@
 |1220|5.9 Presentation: Group 3’s findings||	
 |1240|5.10 Presentation: Group 4’s findings||	
 |1300|**Lunch**||	
-|1400|5.11 Discussions/summary of groups finding (5.5-5.8) & briefing on breakout groups discussion (5.12)|Chair: ???|	
+|1400|5.11 Discussions/summary of groups finding (5.5-5.8) & briefing on breakout groups discussion (5.12)|Chair: **TBC**|	
 |1430|5.12 Breakout groups discussion on end-user needs/applications of S2S products|Team leaders, members, and facilitators| 	
 |1600|**Tea break**||	
-|1630|5.13 Sharing of discussions by groups (15 mins per group)|Chair: ???|	
+|1630|5.13 Sharing of discussions by groups (15 mins per group)|Chair: **TBC**|	
 |1730|Closing remarks, survey|MSS, all|	
 |1800|End||
