@@ -1,4 +1,4 @@
-### Observation and model data/verification of indices
+### Observation and model data, verification of indices
 * Gridded data sources for verification
 * Downloading model/observation data from IRI Data Library 
 * Pre-processing gridded observation data for verification and visualisation (code run-through) 
