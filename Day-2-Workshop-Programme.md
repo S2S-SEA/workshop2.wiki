@@ -4,7 +4,7 @@
 * Pre-processing gridded observation data for verification and visualisation (code run-through) 
 * Processing S2S model data for verification and visualisation (code run-through) of the selected index/indices
 
-> Participants will be informed their groups at this point, and to start thinking about months/regions of interest
+> Participants will be informed of their groups at this point, and to start thinking about months/regions of interest
 
 |Time|Activity|Remarks|
 |---|---|---|
