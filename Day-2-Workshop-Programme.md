@@ -13,7 +13,7 @@
 |1100|**Tea break**||
 |1130|2.3 Practical: Downloading and pre-processing ECMWF S2S model data from IRI Data Library using Python (Short quiz: on familiarity with concepts taught so far)|Thea Turkington|
 |1300|**Lunch**||	
-|1400|2.4 Lecture: Application of S2S, tailoring and verification of forecast products|Andrew Robertson|
+|1400|2.4 Lecture: Application of S2S, tailoring and verification of forecast products|Andrew W. Robertson|
 |1500|2.5 Practical: Post-processing model data and assessing forecast products for rainfall indices/percentiles (“dry” conditions)|[Tan Wee Leng (Mr.), MSS](http://ccrs.weather.gov.sg/our-people/tan-wee-leng/)|
 |1600|**Tea break**|	
 |1630|(continued) 2.5 Practical: Post-processing model data and assessing forecast products for rainfall indices/percentiles (“dry” conditions)|Tan Wee Leng|
