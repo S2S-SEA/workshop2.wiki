@@ -1,4 +1,4 @@
-### Introduction to downscaling
+### Introduction to downscaling, end-user requirements
 * Continuation of Day 3’s MOS exercises
 * Model/data skill analyses (verification)
 * Parallel session (afternoon): End-user engagement
