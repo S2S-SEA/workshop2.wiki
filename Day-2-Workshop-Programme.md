@@ -1,11 +1,10 @@
-## DAY 2 – TUE, 14 AUG 2018
-Observation and model data/verification of indices
+### Observation and model data/verification of indices
 * Gridded data sources for verification
 * Downloading model/observation data from IRI Data Library 
 * Pre-processing gridded observation data for verification and visualisation (code run-through) 
 * Processing S2S model data for verification and visualisation (code run-through) of the selected index/indices
 
-[Participants will be informed their groups at this point, and to start thinking about months/regions of interest]	
+> Participants will be informed their groups at this point, and to start thinking about months/regions of interest
 0900	2.1 Lecture: Introduction to IRI Data Library – downloading observation and model data sources	Ángel G. Muñoz
 1000	2.2 Practical: Downloading and pre-processing TRMM data from IRI Data Library using Python	Thea Turkington
 
