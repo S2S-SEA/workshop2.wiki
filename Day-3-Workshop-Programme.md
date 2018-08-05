@@ -1,4 +1,4 @@
-### Verification of indices, introduction to statistical downscaling
+### Verification of indices, introduction to downscaling
 * Continuation of Day 2’s verification exercises
 * Basis of statistical techniques (Model Output Statistics)
 * Introduction to the Climate Predictability Tool (CPT)
