@@ -1,7 +1,8 @@
 ### Introduction to downscaling
-•	Continuation of Day 3’s MOS exercises
-•	Model/data skill analyses (verification)
-•	Parallel session (afternoon): End-user engagement
+* Continuation of Day 3’s MOS exercises
+* Model/data skill analyses (verification)
+* Parallel session (afternoon): End-user engagement
+
 0900	4.1 Lecture: Some metrics of skill
 Ángel G. Muñoz/Andrew W Robertson
 0930	4.2 Practical: Using PyCPT to apply MOS to subseasonal forecasts	Ángel G. Muñoz/Andrew W Robertson
