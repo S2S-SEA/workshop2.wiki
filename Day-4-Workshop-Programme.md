@@ -14,5 +14,5 @@
 |1400|4.4b Parallel session: Application requirements of end-users|End-users|	
 |1600|**Tea break**||	
 |1630|(continued) 4.4a Practical: Continuation of analyses/summarise findings for last day presentation|NMHSs|	
-|1639|(continued) 4.4b Parallel session: Application requirements of end-users|End-users|	
+|1630|(continued) 4.4b Parallel session: Application requirements of end-users|End-users|	
 |1730|End||	
