@@ -13,8 +13,8 @@
 * [Day 5, 17 Aug](Day-5-Workshop-Programme)
 
 ### Resources
-* Presentations on Google Drive
-* Data on Google Drive
+* [Presentations on Google Drive](https://drive.google.com/open?id=1nZVYrhBaaLmctg17yhFEamiYGT6Ddl3e)
+* [Data on Google Drive](https://drive.google.com/open?id=1N6hQsmjB_xQBVdfUxJD63vZ_FE4tDFJJ)
 * [Python basics tutorial](https://www.codecademy.com/learn/python)
 * [NetCDF basics tutorial](https://www.unidata.ucar.edu/software/netcdf/netcdf-4/newdocs/netcdf-tutorial/)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
