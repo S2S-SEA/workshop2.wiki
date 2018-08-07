@@ -18,7 +18,7 @@
 * [Python basics tutorial](https://www.codecademy.com/learn/python)
 * [NetCDF basics tutorial](https://www.unidata.ucar.edu/software/netcdf/netcdf-4/newdocs/netcdf-tutorial/)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
-* [Preconfigured VM/appliance](https://drive.google.com/file/d/1-DkTI50eabTQ8wAttR0BP40tpoA6H9fj/view?usp=sharing)
+* [Preconfigured VM/appliance](https://drive.google.com/open?id=1Z0dLfGYuqc2_QFfBgLGhoMdTvd09DKIp)
   * Warning ~ 3GB
 * Worksheets for practicals
 * Initial Dates & Weeks in Nov
