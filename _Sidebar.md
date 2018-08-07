@@ -19,7 +19,7 @@
 * [NetCDF basics tutorial](https://www.unidata.ucar.edu/software/netcdf/netcdf-4/newdocs/netcdf-tutorial/)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
 * [Preconfigured VM/appliance](https://drive.google.com/open?id=1Z0dLfGYuqc2_QFfBgLGhoMdTvd09DKIp)
-  * Warning ~ 3GB
+  * Warning ~ 4GB
 * Worksheets for practicals
 * Initial Dates & Weeks in Nov
 * Initial Dates & Weeks ALL Months
