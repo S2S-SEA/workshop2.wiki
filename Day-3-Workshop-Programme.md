@@ -5,8 +5,8 @@
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0900|3.1 Practical: Assessing forecast products for rainfall indices/percentiles (“wet” conditions)|[Ryan Kang (Mr.), MSS](http://ccrs.weather.gov.sg/our-people/ryan-kang/)|
-|1000|(continued) 3.1 Practical: Assessing forecast products for rainfall indices/percentiles (“wet” conditions”)|Ryan Kang|
+|0900|3.1 Practical: Assessing forecast products for rainfall indices/percentiles (extending from "weekly" to "biweekly")|[Ryan Kang (Mr.), MSS](http://ccrs.weather.gov.sg/our-people/ryan-kang/)|
+|1000|(continued) 3.1 Practical: Assessing forecast products for rainfall indices/percentiles (extending from "weekly" to "biweekly")|Ryan Kang|
 |1100|**Tea break**||	
 |1130|3.2 Practical: Continuation of analyses/summarise findings for last day presentation|All|
 |1300|**Lunch**||	
