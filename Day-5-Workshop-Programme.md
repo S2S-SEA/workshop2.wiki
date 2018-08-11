@@ -22,5 +22,5 @@
 |1430|5.12 Breakout groups discussion on end-user needs/applications of S2S products|Team leaders, members, and facilitators| 	
 |1600|**Tea break**||	
 |1630|5.13 Sharing of discussions by groups (15 mins per group)|Chair: **TBC**, Rapporteur: **TBC**|	
-|1730|Closing remarks, survey|MSS, all|	
+|1730|Presentation of certificates to 5-day NMHS participants, closing remarks, survey|MSS, all|	
 |1800|End||
