@@ -21,8 +21,7 @@
 * [Preconfigured VM/appliance](https://drive.google.com/open?id=1Z0dLfGYuqc2_QFfBgLGhoMdTvd09DKIp)
   * Warning ~ 4GB
 * Worksheets for practicals
-* Initial Dates & Weeks in Nov
-* Initial Dates & Weeks ALL Months
+* [2017 initialisation dates planner](https://drive.google.com/file/d/0B3XJJrxfPbAxaVpqclJIanVtbzVkc2JIelpOVThpNEFYTGpJ/view?usp=sharing)
 * Guidelines for presentation
 
 ### Post Workshop
