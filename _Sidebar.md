@@ -22,7 +22,7 @@
   * Warning ~ 4GB
 * [Worksheets for practicals](https://drive.google.com/file/d/185plgzw9kEoeR4bVHMI1IIsBqJtB6XVa/view?usp=sharing)
 * [2017 initialisation dates planner](https://drive.google.com/file/d/0B3XJJrxfPbAxaVpqclJIanVtbzVkc2JIelpOVThpNEFYTGpJ/view?usp=sharing)
-* Guidelines for presentation
+* Guidelines for **group presentation**
 
 ### Post Workshop
 * [End-of-workshop Survey](https://goo.gl/forms/zTBK8ILzNH8BVGp83)
