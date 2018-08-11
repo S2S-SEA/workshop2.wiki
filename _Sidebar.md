@@ -26,4 +26,4 @@
 * Guidelines for presentation
 
 ### Post Workshop
-* End-of-workshop Survey
+* [End-of-workshop Survey](https://goo.gl/forms/zTBK8ILzNH8BVGp83)
