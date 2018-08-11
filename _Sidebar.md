@@ -20,7 +20,7 @@
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
 * [Preconfigured VM/appliance](https://drive.google.com/open?id=1Z0dLfGYuqc2_QFfBgLGhoMdTvd09DKIp)
   * Warning ~ 4GB
-* Worksheets for practicals
+* [Worksheets for practicals](https://drive.google.com/file/d/185plgzw9kEoeR4bVHMI1IIsBqJtB6XVa/view?usp=sharing)
 * [2017 initialisation dates planner](https://drive.google.com/file/d/0B3XJJrxfPbAxaVpqclJIanVtbzVkc2JIelpOVThpNEFYTGpJ/view?usp=sharing)
 * Guidelines for presentation
 
