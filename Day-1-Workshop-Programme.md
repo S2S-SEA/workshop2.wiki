@@ -17,7 +17,7 @@
 |1015|**Tea break**||	
 |1045|Brief introduction of all participants||	
 |1115|1.1 Lecture: Introduction to subseasonal predictions and sources of predictability|Andrew Robertson|
-|1215|1.2 Practical: setting up Linux Virtual Machine|Raizan Rahmat| 
+|1215|1.2 Practical: setting up Linux Virtual Machine [(slides)](https://drive.google.com/open?id=1d6ogtAkRqbqYhQxYwjjFQq0Q64zga4rK)|Raizan Rahmat| 
 |1300|**Lunch**||	
 |1400|1.3 Lecture: Introduction to the S2S Prediction Project and the S2S Database|[Ángel G. Muñoz (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/angel-munoz/)|
 |1445|1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system|Andrew Robertson|
