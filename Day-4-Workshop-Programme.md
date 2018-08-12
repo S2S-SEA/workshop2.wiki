@@ -11,7 +11,7 @@
 |1130|4.3 Multiscale climate processes and rainfall variability in the Maritime Continent|Dr. Joshuan Qian, CCRS|
 |1200|4.4 Practical: Skill analysis|Ángel G. Muñoz|
 |1300|Lunch||	
-|1400|(continued) 4.4 Practical: Skill analysis or 4.5a Practical: Continuation of analyses/summarise findings for last day presentation||	
+|1400|(continued) 4.4 Practical: Skill analysis OR 4.5a Practical: Continuation of analyses/summarise findings for last day presentation||	
 |1400|4.6b Parallel session: Application requirements of end-users|End-users|	
 |1600|**Tea break**||	
 |1630|(continued) 4.5a Practical: Continuation of analyses/summarise findings for last day presentation|NMHSs|	
