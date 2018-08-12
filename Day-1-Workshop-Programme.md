@@ -12,7 +12,7 @@
 |0900|Opening||
 ||Welcome address by Director of CCRS|[Erland Källén (Dr.), CCRS](http://ccrs.weather.gov.sg/our-people/erland-kallen/)|
 ||Opening remarks by S2S Prediction Project Co-Chair|[Andrew Robertson (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/andrew-robertson/)|
-|0920|S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives|[Raizan Rahmat (Mr.), MSS](http://ccrs.weather.gov.sg/raizan-rahmat/)|
+|0920|S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives [(slides)](https://drive.google.com/file/d/184Z6jq2G0O_tMMkp_qpUjaCcqmSlWcuK/view?usp=sharing)|[Raizan Rahmat (Mr.), MSS](http://ccrs.weather.gov.sg/raizan-rahmat/)|
 |1000|Group photo-taking||	
 |1015|**Tea break**||	
 |1045|Brief introduction of all participants||	
