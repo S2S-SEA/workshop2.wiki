@@ -20,7 +20,7 @@
 |1215|1.2 Practical: setting up Linux Virtual Machine [(slides)](https://drive.google.com/open?id=1d6ogtAkRqbqYhQxYwjjFQq0Q64zga4rK)|Raizan Rahmat| 
 |1300|**Lunch**||	
 |1400|1.3 Lecture: Introduction to the S2S Prediction Project and the S2S Database|[Ángel G. Muñoz (Dr.), IRI](https://iri.columbia.edu/contact/staff-directory/angel-munoz/)|
-|1445|1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system|Andrew Robertson|
+|1445|1.4 Lecture: ECMWF S2S model configuration and ensemble prediction system [(slides)](https://drive.google.com/open?id=1DQJD1eHMu6MfRqRbn2_2alXlYy8jCETa)|Andrew Robertson|
 |1530|1.5 Practical: NetCDF basics|[Thea Turkington (Dr.), MSS](http://ccrs.weather.gov.sg/our-people/thea-turkington/)|
 |1600|**Tea break**||	
 |1630|(continued) 1.5 Practical: NetCDF basics|Thea Turkington|
