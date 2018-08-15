@@ -13,7 +13,7 @@
 |1030|5.5 Use/requirements of subseasonal Predictions in disaster risk management|Qingyuan Pang (Mr.), AHA Centre|
 |1050|5.6 Use/requirements of subseasonal Predictions in water resource managements|Sutardi Sudirman (Dr.), GWP SEA|
 |1110|**Tea break**||	
-|1140|5.7 Presentation: Group 1’s findings||	
+|1140|5.7 Presentation: Group 1’s findings|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
 |1200|5.8 Presentation: Group 2’s findings||	
 |1220|5.9 Presentation: Group 3’s findings||	
 |1240|5.10 Presentation: Group 4’s findings||	
