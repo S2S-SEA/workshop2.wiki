@@ -8,19 +8,19 @@
 |---|---|---|
 |0900|5.1 Introduction to S2S and its future products in different applications|Andrew W. Robertson|
 |0930|5.2 Relevance of S2S to the ASEAN region|Thea Turkington|
-|0950|5.3 ADAGE – Integrating S2S within a dynamic risk assessment framework|Dr. Govindarajalu Srinivasan, RIMES|
-|1010|5.4 Opportunities for advancing S2S applications for disaster risk reduction in South-East Asia|Ms. Kareff Rafisura, UN ESCAP|
-|1030|5.5 Use/requirements of subseasonal Predictions in disaster risk management|Mr. Qingyuan Pang, AHA Centre|
-|1050|5.6 Use/requirements of subseasonal Predictions in water resource managements|Dr. Sutardi Sudirman, GWP SEA|
+|0950|5.3 ADAGE – Integrating S2S within a dynamic risk assessment framework|Govindarajalu Srinivasan (Dr.), RIMES|
+|1010|5.4 Opportunities for advancing S2S applications for disaster risk reduction in South-East Asia|Kareff Rafisura Ms. , UN ESCAP|
+|1030|5.5 Use/requirements of subseasonal Predictions in disaster risk management|Qingyuan Pang (Mr.), AHA Centre|
+|1050|5.6 Use/requirements of subseasonal Predictions in water resource managements|Sutardi Sudirman (Dr.), GWP SEA|
 |1110|**Tea break**||	
 |1140|5.7 Presentation: Group 1’s findings||	
 |1200|5.8 Presentation: Group 2’s findings||	
 |1220|5.9 Presentation: Group 3’s findings||	
 |1240|5.10 Presentation: Group 4’s findings||	
 |1300|**Lunch**||	
-|1400|5.11 Discussions/summary of groups finding (5.5-5.8) & briefing on breakout groups discussion (5.12)|Chair: **TBC**, Rapporteur: **TBC**|	
+|1400|5.11 Discussions/summary of groups finding (5.5-5.8) & briefing on breakout groups discussion (5.12)|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
 |1430|5.12 Breakout groups discussion on end-user needs/applications of S2S products|Team leaders, members, and facilitators| 	
 |1600|**Tea break**||	
-|1630|5.13 Sharing of discussions by groups (15 mins per group)|Chair: **TBC**, Rapporteur: **TBC**|	
+|1630|5.13 Sharing of discussions by groups (15 mins per group)|Chair: Govindarajalu Srinivasan, Rapporteur: Tan Wee Leng|	
 |1730|Presentation of certificates to 5-day NMHS participants, closing remarks, survey|MSS, all|	
 |1800|End||
