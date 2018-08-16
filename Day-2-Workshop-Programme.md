@@ -8,7 +8,7 @@
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0900|2.1 Lecture: Introduction to IRI Data Library – downloading observation and model data sources|Ángel G. Muñoz|
+|0900|2.1 Lecture: Introduction to IRI Data Library – downloading observation and model data sources [(slides)](https://drive.google.com/open?id=1Ive1GJlEasjQcgD62UJE1u1VWTDURpje)|Ángel G. Muñoz|
 |1000|2.2 Practical: Downloading and pre-processing TRMM data from IRI Data Library using Python [(slides)](https://drive.google.com/open?id=1l4TZnJ10cDdOzRGUnkZwo6z5TJ06YQCc)|Thea Turkington|
 |1100|**Tea break**||
 |1130|2.3 Practical: Downloading and pre-processing ECMWF S2S model data from IRI Data Library using Python [(slides)](https://drive.google.com/open?id=1UQCQ8NikgMnYHILDmqYE8IMaSiLw5Je1) (Short quiz: on familiarity with concepts taught so far)|Thea Turkington|
