@@ -11,7 +11,7 @@
 |1130|3.2 Practical: Continuation of analyses/summarise findings for last day presentation|All|
 |1300|**Lunch**||	
 |1400|3.3 Lecture: Statistical techniques/basis for subseasonal predictions (MOS/CCA) [(slides)](https://drive.google.com/open?id=1dNVTeGV12AxAZOWZ709OkOCZy-9Wdpes)|Andrew W. Robertson|
-|1500|3.4 Lecture: Introduction to Climate Predictability Tool (CPT)|Ángel G. Muñoz|
+|1500|3.4 Lecture: Introduction to Climate Predictability Tool (CPT) [(slides)](https://drive.google.com/open?id=1iOelR34RpZmerhmuPP9-q4deSxzqaI1C)|Ángel G. Muñoz|
 |1600|**Tea break**||	
 |1630|3.5 Practical: Using PyCPT to apply MOS to subseasonal forecasts|Ángel G. Muñoz/Andrew W. Robertson|
 |1730|End||	
