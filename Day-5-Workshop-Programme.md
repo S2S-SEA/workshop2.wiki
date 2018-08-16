@@ -13,10 +13,10 @@
 |1030|5.5 Use/requirements of subseasonal Predictions in disaster risk management|Qingyuan Pang (Mr.), AHA Centre|
 |1050|5.6 Use/requirements of subseasonal Predictions in water resource managements|Sutardi Sudirman (Dr.), GWP SEA|
 |1110|**Tea break**||	
-|1140|5.7 Presentation: Group 1’s findings|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
-|1200|5.8 Presentation: Group 2’s findings||	
-|1220|5.9 Presentation: Group 3’s findings||	
-|1240|5.10 Presentation: Group 4’s findings||	
+|1140|5.7 Presentation: Group 1 (Indonesia & Philippines)|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
+|1200|5.8 Presentation: Group 2 (Myanmar & Thailand)||	
+|1220|5.9 Presentation: Group 3 (Laos & Vietnam)||	
+|1240|5.10 Presentation: Group 4 (Malaysia & Singapore)||	
 |1300|**Lunch**||	
 |1400|5.11 Discussions/summary of groups finding (5.5-5.8) & briefing on breakout groups discussion (5.12)|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
 |1430|5.12 Breakout groups discussion on end-user needs/applications of S2S products|Team leaders, members, and facilitators| 	
