@@ -6,8 +6,8 @@
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0900|5.1 Introduction to S2S and its future products in different applications|Andrew W. Robertson|
-|0930|5.2 Relevance of S2S to the ASEAN region|Thea Turkington|
+|0900|5.1 Introduction to S2S and its future products in different applications [(slides)](https://drive.google.com/open?id=1u7QNMyujSR01VkccBbMg3SS-L5FpMUrr)|Andrew W. Robertson|
+|0930|5.2 Relevance of S2S to the ASEAN region [(slides)](https://drive.google.com/open?id=156HChn7t89bASAYdHKoi6xgGWyusQx7G)|Thea Turkington|
 |0950|5.3 Opportunities for advancing S2S applications for disaster risk reduction in South-East Asia|Kareff Rafisura Ms. , UN ESCAP|
 |1010|5.4 ADAGE – Integrating S2S within a dynamic risk assessment framework|Govindarajalu Srinivasan (Dr.), RIMES|
 |1030|5.5 Use/requirements of subseasonal Predictions in water resource managements|Sutardi Sudirman (Dr.), GWP SEA|
