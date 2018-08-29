@@ -10,8 +10,8 @@
 |0930|5.2 Relevance of S2S to the ASEAN region [(slides)](https://drive.google.com/open?id=156HChn7t89bASAYdHKoi6xgGWyusQx7G)|Thea Turkington|
 |0950|5.3 Opportunities for advancing S2S applications for disaster risk reduction in South-East Asia [(slides)](https://drive.google.com/open?id=1XDpN4NT9sG2sUVnLST6Y8sOriGVDOSY6)|Kareff Rafisura Ms. , UN ESCAP|
 |1010|5.4 ADAGE – Integrating S2S within a dynamic risk assessment framework [(slides)](https://drive.google.com/open?id=1s2kmPK8CqRm1w7ARVavZxenp0W8QtVV7)|Govindarajalu Srinivasan (Dr.), RIMES|
-|1030|5.5 Use/requirements of subseasonal Predictions in water resource managements|Sutardi Sudirman (Dr.), GWP SEA|
-|1050|5.6 Use/requirements of subseasonal Predictions in disaster risk management|Qingyuan Pang (Mr.), AHA Centre|
+|1030|5.5 Use/requirements of subseasonal Predictions in water resource managements [(slides)](https://drive.google.com/open?id=15nr-OARRUswg9awc2rImajOnTFO0huEd)|Sutardi Sudirman (Dr.), GWP SEA|
+|1050|5.6 Use/requirements of subseasonal Predictions in disaster risk management [(slides)](https://drive.google.com/open?id=10m56XZ3YO37xIC1Iu2TDZC-ctMXlDZgE)|Qingyuan Pang (Mr.), AHA Centre|
 |1110|**Tea break**||	
 |1140|5.7 Presentation: Group 1 (Indonesia & Philippines)|Chair: Thea Turkington, Rapporteur: Ryan Kang|	
 |1200|5.8 Presentation: Group 2 (Myanmar & Thailand)||	
