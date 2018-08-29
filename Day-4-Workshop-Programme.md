@@ -5,7 +5,7 @@
 
 |Time|Activity|Remarks|
 |---|---|---|
-|0900|4.1 Lecture: Metrics of skill|Ángel G. Muñoz/Andrew W. Robertson|
+|0900|4.1 Lecture: Metrics of skill [(slides)](https://drive.google.com/open?id=1Encq5RL1RO_1CGGjtwc_1negiQR4h06w)|Ángel G. Muñoz/Andrew W. Robertson|
 |0930|4.2 Practical: Using PyCPT to apply MOS to subseasonal forecasts|Ángel G. Muñoz/Andrew W. Robertson|
 |1100|**Tea break**||	
 |1130|4.3 Multiscale climate processes and rainfall variability in the Maritime Continent|Dr. Joshua Qian, CCRS|
